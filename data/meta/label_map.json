@@ -1,0 +1,6 @@
+{
+  "twist_cw": 0,
+  "twist_ccw": 1,
+  "pinch_hold": 2,
+  "idle_noise": 3
+}

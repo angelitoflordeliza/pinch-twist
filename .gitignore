@@ -1,0 +1,91 @@
+# ──────────────────────────────────────────────
+#  Python
+# ──────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+
+# ──────────────────────────────────────────────
+#  Virtual environments
+# ──────────────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+.env
+
+# ──────────────────────────────────────────────
+#  Jupyter / IPython
+# ──────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ──────────────────────────────────────────────
+#  ML / Deep-learning artefacts
+# ──────────────────────────────────────────────
+# Trained model checkpoints (large binary files)
+checkpoints/
+*.keras
+*.h5
+*.pb
+*.ckpt
+*.ckpt.*
+*.index
+*.meta
+saved_model/
+
+# ──────────────────────────────────────────────
+#  Data – keep structure, ignore heavy files
+# ──────────────────────────────────────────────
+# Raw video / image data collected from the camera
+data/raw/
+
+# Preprocessed NumPy arrays (can be regenerated)
+data/processed/*.npy
+
+# Keep metadata files (label_map.json, samples.csv) tracked
+# data/meta/ is intentionally NOT ignored
+
+# ──────────────────────────────────────────────
+#  Logs & plots
+# ──────────────────────────────────────────────
+logs/
+*.log
+# If you want to keep plots, remove the next two lines
+# logs/*.png
+
+# ──────────────────────────────────────────────
+#  OS / editor junk
+# ──────────────────────────────────────────────
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# VS Code
+.vscode/
+
+# PyCharm / JetBrains
+.idea/
+
+# ──────────────────────────────────────────────
+#  Misc
+# ──────────────────────────────────────────────
+*.tmp
+*.bak
+*.swp
+*.swo
